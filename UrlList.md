@@ -8,7 +8,7 @@ Service Liste:
 | office2.freischule.info   | VirtualOffice    | 3002     |
 | admin.freischule.info     | AdminClient      | 3000     |
 | chat.freischule.info      | MessangerClient  | statisch |
-| wavy.freischule.info      | WavyMania        | 5000     |
+| wavy.freischule.info      | WavyMania        | statisch |
 
 # Services
 | auth.freischule.info      | AuthService        | 8001 | 
