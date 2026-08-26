@@ -24,6 +24,7 @@
 | **PresenceService** | `https://presence.freischule.info` | Online-Status, SSE-Push für Echtzeit-Benachrichtigungen |
 | **MediaService** | `https://media.freischule.info` | Upload und Auslieferung von Bildern/Videos |
 | **GitService** | `https://git.freischule.info` | Abstraktion für GitHub/Gitea (Issues, Comments, CLI, Webhooks) |
+| **ForumService** | `https://forum.freischule.info` | Diskussionsforum: Pro/Contra/Differenzierung-Argumentbaum + klassische Kommentare |
 | **RecordingService** | `https://recording.freischule.info` | LiveKit-Aufzeichnungen |
 | **LiveKit** | `https://live.freischule.info` | Echtzeit-Kommunikation (Audio/Video/Screen) openSource |
 | **AdminClient** | `https://admin.freischule.info` | Browser-Dashboard zur Verwaltung aller Services |
@@ -52,4 +53,5 @@ Jeder Service hat eine eigene Datei:
 - [MessageService](./MessageService.md)
 - [MediaService](./MediaService.md)
 - [GitService](./GitService.md)
+- [ForumService](./ForumService.md)
 - [RecordingService](./RecordingService.md)
