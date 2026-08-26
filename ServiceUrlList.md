@@ -9,6 +9,8 @@ Service Liste:
 | admin.freischule.info     | AdminClient      | 3000     |
 | chat.freischule.info      | MessangerClient  | statisch |
 | wavy.freischule.info      | WavyMania        | statisch |
+| forum.freischule.info     | ForumService     | 3017     |
+
 
 # Services
 | auth.freischule.info      | AuthService        | 8001 | 
@@ -19,7 +21,7 @@ Service Liste:
 | message.freischule.info   | MessageService     | 3006 | 
 | media.freischule.info     | MediaService       | 3014 | 
 | git.freischule.info       | GitService         | 3007 | 
-| recording.freischule.info | RecordingService   | 4001 |
+| recording.freischule.info | RecordingService   | 3015 |
 | wave.freischule.info      | WaveService        | 5001 |
 | geo.freischule.info       | GeoService         | 5002 |
 | token.freischule.info     | TokenService       | 5003 |
