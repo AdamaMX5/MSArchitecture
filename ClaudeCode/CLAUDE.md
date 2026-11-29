@@ -55,7 +55,7 @@ Wenn an diesem Projekt mit mehreren Agenten gearbeitet wird, gelten folgende Rol
 - Kommentiert komplexe Logik auf Englisch
 - Erstellt keine Dateien, die bereits existieren
 - Nutzt bestehende Abstraktionen und Utilities, bevor neue erstellt werden
-- Wartet auf Freigabe des Code-Review-Agenten vor dem Push nach main
+- Wartet auf Freigabe des Code-Review-Agenten vor dem Push nach master
 
 ---
 
@@ -146,5 +146,5 @@ Team-Struktur:
 - Software-Experte: implementiert den Fix/das Feature
 - Test-Experte: liest den Issue, leitet Akzeptanzkriterien ab, schreibt Tests (Backend: VERIFIED, Frontend: PLAUSIBLE)
 - Sicherheits-Experte: auditiert alle neuen Endpunkte und Auth-Flows
-- Code-Review-Experte: gibt finale Freigabe erst nach OK von Test- und Security-Agent, dann Push nach main
+- Code-Review-Experte: gibt finale Freigabe erst nach OK von Test- und Security-Agent, dann Push nach master
 ```
