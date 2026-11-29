@@ -122,7 +122,7 @@ Wenn an diesem Projekt mit mehreren Agenten gearbeitet wird, gelten folgende Rol
    - Test-Experte validiert Issue und schreibt/prüft Tests (VERIFIED oder PLAUSIBLE)
    - Sicherheits-Experte auditiert
    - Code-Review-Experte gibt finale Freigabe
-3. **Nach Freigabe:** Code wird direkt nach main gepusht
+3. **Nach Freigabe:** Code wird direkt nach master gepusht
 4. **Planfreigabe erforderlich** bei Änderungen an auth-relevanten Dateien – kein Agent darf diese ohne vorherige Bestätigung durch den Entwickler ändern
 5. **Modelle:** Opus für komplexes Reasoning (Architekturentscheidungen, Security-Analyse), Sonnet für Standard-Implementierung
 
@@ -140,7 +140,7 @@ Wenn an diesem Projekt mit mehreren Agenten gearbeitet wird, gelten folgende Rol
 ## Agent Team starten (Beispiel-Prompt)
 
 ```
-Erstelle ein Agent Team für folgenden Issue: [Issue-Beschreibung]
+Erstelle ein AgentTeam für folgenden Issue: [Issue-Beschreibung]
 
 Team-Struktur:
 - Software-Experte: implementiert den Fix/das Feature
